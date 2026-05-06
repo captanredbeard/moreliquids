@@ -1,0 +1,8 @@
+[
+	{
+		code: "climateDirtyWaterTint",
+		texture: { base: "environment/dirtywatertint" },
+		padding: 4,
+		loadIntoBlockTextureAtlas: true
+	}
+]
